@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "url": "https://environment.data.gov.uk/api/file/download?fileDataSetId=b15bdd08-6e4b-4f12-9429-6c07f50e2698&fileName=RoFSW_KeySummaryInfo.zip",
+      "raw_sha256": "f66b81630b22c0d650ab82848fa54c05ab3e9074ebc845cf68c6659d081f51ab",
+      "bytes": 1271705
+    },
+    {
+      "url": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-2026-09.csv",
+      "raw_sha256": "802e3db6822b08551fed907de37d2265732a9e4af35399aa5a0bd0464199fce9",
+      "bytes": 7600567
+    }
+  ],
+  "method": "EA November 2026 local authority district residential exposure counts and shares; monthly HPI aggregates October 2025\u2013September 2026. Explicit name alias lookup, including ONS-confirmed E07000083."
+}

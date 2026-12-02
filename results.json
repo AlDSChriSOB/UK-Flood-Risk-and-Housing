@@ -1,0 +1,13 @@
+{
+  "flood_areas": 296,
+  "matched_full": 295,
+  "unmatched_ea": [
+    "Isles of Scilly"
+  ],
+  "missing_full_12m": [],
+  "spearman_high_vs_september": 0.2855,
+  "spearman_high_vs_12m": 0.2854,
+  "spearman_high_vs_12m_excluding_london": 0.1184,
+  "spearman_any_vs_12m": 0.1923,
+  "hpi_only": []
+}
